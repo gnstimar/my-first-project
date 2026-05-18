@@ -1,0 +1,6 @@
+.env
+*.log
+build/
+dist/
+node-modules/
+target/{\rtf1}
